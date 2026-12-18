@@ -6,11 +6,11 @@
 
 <!-- TYPING EFFECT -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=21&pause=1200&color=6C47FF&center=true&vCenter=true&width=780&lines=From+Applied+Physics+to+Commercial+AI;Automating+SMBs+with+Natural+Language;Research+in+Early+Skin+Cancer+Detection;M.Sc.+in+Computer+Science+%40+INAOE+%26+UGA+Grenoble" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=21&pause=1200&color=6C47FF&center=true&vCenter=true&width=780&lines=From+Applied+Physics+to+Commercial+AI;Automating+SMBs+with+Natural+Language;Research+in+Early+Skin+Cancer+Detection;M.Sc.+in+Computer+Science+%40+INAOE+%E2%80%94+Robotics+Research+Group" alt="Typing SVG" />
 </a>
 
 <pre>
-<code>📍 Puebla, Mexico  |  🎓 INAOE & UGA Grenoble — Computer Science  |  🚀 Founder, Reservity AI</code>
+<code>📍 Puebla, Mexico  |  🎓 INAOE — Computer Science, Robotics Research Group  |  🚀 Founder, Reservity AI</code>
 </pre>
 
 <a href="https://www.reservity.ai/" target="_blank">
@@ -30,7 +30,7 @@
 
 I'm a physicist and computer scientist. I founded and lead the technical side of **Reservity AI**, a platform that automates bookings and client interactions for small and medium-sized businesses through conversational AI. My work starts from a simple premise: the models and math you study in graduate school don't have to stay there — they can become tools that any business uses every day to stop losing appointments and clients.
 
-Before founding the company, I went through applied physics, AI research applied to oncology, and I'm now pursuing graduate studies in computing and artificial intelligence at **INAOE** and **Université Grenoble Alpes (MoSIG)**. That mix — mathematical rigor plus real product — is the thread running through everything I build.
+Before founding the company, I went through applied physics, AI research applied to oncology, and I'm now pursuing graduate studies in computing and artificial intelligence at **INAOE**, where I'm a member of the **Robotics Research Group**. That mix — mathematical rigor plus real product — is the thread running through everything I build.
 
 ---
 
@@ -38,7 +38,7 @@ Before founding the company, I went through applied physics, AI research applied
 
 * **B.Sc. in Applied Physics** — High-level mathematical training focused on modeling complex systems: linear algebra, calculus, and stochastic methods applied directly to algorithm design.
 * **M.Sc. in progress · INAOE** — Instituto Nacional de Astrofísica, Óptica y Electrónica (National Institute of Astrophysics, Optics and Electronics). Specialization in Computer Science and Artificial Intelligence.
-* **M.Sc. in progress · MoSIG, Université Grenoble Alpes** — Master of Science in Informatics at Grenoble, a two-year international program jointly organized by Grenoble INP - Ensimag and IM²AG (UGA), taught in English. Focus on advanced informatics and artificial intelligence.
+  * **Robotics Research Group, INAOE** — under the supervision of Dr. Iván Alejandro Gutiérrez Giles, Dr. José Martínez-Carranza and Dr. Leticia Oyuki Rojas-Pérez.
 
 ---
 
@@ -117,5 +117,5 @@ Always open to connecting with other founders, researchers working on AI applied
   <br/>
   <p><i>Edgar Alan Rangel Jiménez — Founder & Tech Lead, Reservity AI</i></p>
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=6C47FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=EdgarRJ&label=PROFILE+VIEWS&color=6C47FF&style=for-the-badge" alt="Profile Views" />
 </div>
