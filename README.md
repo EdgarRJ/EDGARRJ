@@ -38,7 +38,7 @@ Before founding the company, I went through applied physics, AI research applied
 
 * **B.Sc. in Applied Physics** — High-level mathematical training focused on modeling complex systems: linear algebra, calculus, and stochastic methods applied directly to algorithm design.
 * **M.Sc. in progress · INAOE** — Instituto Nacional de Astrofísica, Óptica y Electrónica (National Institute of Astrophysics, Optics and Electronics). Specialization in Computer Science and Artificial Intelligence.
-  * **Robotics Research Group, INAOE** — under the supervision of Dr. Iván Alejandro Gutiérrez Giles, Dr. José Martínez-Carranza and Dr. Leticia Oyuki Rojas-Pérez.
+  * **Robotics Research Group, INAOE** — under the supervision of Dr. Iván Alejandro Gutiérrez Giles and Dr. José Martínez-Carranza.
 
 ---
 
